@@ -1,0 +1,6 @@
+{
+  "name": "Simulador Tributário 2027 — CPF Nanoempreendedor vs. CNPJ MEI",
+  "description": "Descubra quanto você pode faturar sem pagar Imposto de Renda e compare CPF Nanoempreendedor e CNPJ MEI para motoristas de aplicativo e autônomos em 2026 e 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
